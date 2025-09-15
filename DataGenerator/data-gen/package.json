@@ -1,0 +1,14 @@
+{
+  "name": "data-gen",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "scripts": {
+    "start": "ts-node send-data.ts"
+  },
+  "dependencies": {
+    "node-fetch": "^2.6.9",
+    "@types/node-fetch": "^2.6.4",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.0.0"
+  }
+}
